@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home page </title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="/css/home.css">
+
+    <style>
+
+        /* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* Background */
+body {
+    height: 100vh;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #333;
+}
+
+/* Main Container */
+.container {
+    background: #fff;
+    padding: 40px;
+    width: 850px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+/* Heading */
+.container h1 {
+    margin-bottom: 10px;
+    color: #444;
+}
+
+.container p {
+    margin-bottom: 30px;
+    color: #777;
+}
+
+/* Card Layout */
+.card-section {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+/* Cards */
+.card {
+    text-decoration: none;
+    background: #f8f9fa;
+    padding: 25px;
+    border-radius: 10px;
+    transition: 0.3s;
+    border: 1px solid #e0e0e0;
+}
+
+.card h2 {
+    color: #5a67d8;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #666;
+    font-size: 14px;
+}
+
+/* Hover Effect */
+.card:hover {
+    transform: translateY(-6px);
+    background: #5a67d8;
+    color: white;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.card:hover h2,
+.card:hover p {
+    color: white;
+}
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Welcome to Student Management System</h1>
+    <p>Select an option to continue</p>
+
+    <div class="card-section">
+
+        <a href="/add" class="card">
+            <h2>➕ Add Record</h2>
+            <p>Insert new data into table</p>
+        </a>
+
+        <a href="/table" class="card">
+            <h2>📋 View Records</h2>
+            <p>See all stored data</p>
+        </a>
+
+        <a href="/update" class="card">
+            <h2>✏️ Update Record</h2>
+            <p>Edit existing data</p>
+        </a>
+
+        <a href="/delete" class="card">
+            <h2>❌ Delete Record</h2>
+            <p>Remove unwanted data</p>
+        </a>
+
+    </div>
+</div>
+
+</body>
+</html>
+</body>
+</html>
